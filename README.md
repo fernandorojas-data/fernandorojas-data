@@ -18,8 +18,6 @@ Soy estudiante de Ingeniería de Sistemas y Analista de Datos en formación, con
 ### Actualmente aprendiendo
 
 * SQL Avanzado
-* DAX
-* Git y GitHub
 * Python para Análisis de Datos
 * Business Intelligence
 
